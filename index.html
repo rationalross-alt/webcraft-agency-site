@@ -292,25 +292,26 @@ img { max-width: 100%; }
 
             <div class="bg-white p-12 shadow-2xl shadow-midnight/5 border border-slate-50">
                 <form id="preview-form" class="space-y-8" onsubmit="handleForm(event)">
+                    <input type="text" name="website_hp" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
                     <div class="grid md:grid-cols-2 gap-8">
                         <div>
                             <label class="block text-[10px] font-bold uppercase tracking-[0.2em] mb-3 text-slate-400">Name</label>
-                            <input type="text" required class="w-full p-4 bg-archGrey border-transparent border focus:bg-white transition-all text-sm font-light">
+                            <input type="text" name="name" required class="w-full p-4 bg-archGrey border-transparent border focus:bg-white transition-all text-sm font-light">
                         </div>
                         <div>
                             <label class="block text-[10px] font-bold uppercase tracking-[0.2em] mb-3 text-slate-400">Company</label>
-                            <input type="text" required class="w-full p-4 bg-archGrey border-transparent border focus:bg-white transition-all text-sm font-light">
+                            <input type="text" name="company" required class="w-full p-4 bg-archGrey border-transparent border focus:bg-white transition-all text-sm font-light">
                         </div>
                     </div>
                     <div>
                         <label class="block text-[10px] font-bold uppercase tracking-[0.2em] mb-3 text-slate-400">Email Address</label>
-                        <input type="email" required class="w-full p-4 bg-archGrey border-transparent border focus:bg-white transition-all text-sm font-light">
+                        <input type="email" name="email" required class="w-full p-4 bg-archGrey border-transparent border focus:bg-white transition-all text-sm font-light">
                     </div>
                     <div>
                         <label class="block text-[10px] font-bold uppercase tracking-[0.2em] mb-3 text-slate-400">Current Website (If any)</label>
-                        <input type="text" class="w-full p-4 bg-archGrey border-transparent border focus:bg-white transition-all text-sm font-light">
+                        <input type="text" name="website" class="w-full p-4 bg-archGrey border-transparent border focus:bg-white transition-all text-sm font-light">
                     </div>
-                    <button type="submit" class="w-full bg-midnight text-archGrey py-6 text-xs font-bold uppercase tracking-[0.3em] hover:bg-champagne hover:text-midnight transition-all shadow-xl shadow-midnight/10">Request My Preview</button>
+                    <button id="preview-submit-btn" type="submit" class="w-full bg-midnight text-archGrey py-6 text-xs font-bold uppercase tracking-[0.3em] hover:bg-champagne hover:text-midnight transition-all shadow-xl shadow-midnight/10">Request My Preview</button>
                 </form>
                 <div id="form-success" class="hidden text-center py-12">
                     <div class="text-champagne text-5xl mb-6">✓</div>
@@ -324,10 +325,10 @@ img { max-width: 100%; }
     <!-- Footer -->
     <footer class="bg-midnight py-16 border-t border-white/5">
         <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-10">
-            <div class="text-archGrey/20 text-[10px] uppercase tracking-[0.3em] mono">
-                © 2024 Webcraft Consulting Ltd. All Rights Reserved.
+            <div class="text-archGrey/40 text-[10px] uppercase tracking-[0.25em] mono">
+                © 2026 Webcraft Consulting (Trading Name of Ross Davidson). All Rights Reserved.
             </div>
-            <div class="flex gap-10 text-archGrey/40 text-[10px] uppercase tracking-[0.2em] mono">
+            <div class="flex gap-10 text-archGrey/60 text-[10px] uppercase tracking-[0.2em] mono">
                 <a href="/privacy/" class="hover:text-champagne transition-colors">Privacy Policy</a>
                 <a href="/terms/" class="hover:text-champagne transition-colors">Terms of Service</a>
             </div>
@@ -358,11 +359,31 @@ img { max-width: 100%; }
             }
         }
 
-        function handleForm(e) {
+        async function handleForm(e) {
             e.preventDefault();
-            document.getElementById('preview-form').classList.add('hidden');
-            document.getElementById('form-success').classList.remove('hidden');
+            const form = document.getElementById('preview-form');
+            const btn = document.getElementById('preview-submit-btn');
+            const data = Object.fromEntries(new FormData(form).entries());
+            const prevTxt = btn ? btn.textContent : '';
+            if (btn) { btn.disabled = true; btn.textContent = 'SENDING REQUEST...'; }
+            try {
+                const r = await fetch('https://portal.webcraftconsulting.co.uk/portal/api/public/agency-enquiry', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data),
+                });
+                const j = await r.json().catch(() => ({}));
+                if (!r.ok || !j.ok) throw new Error(j.error || 'Delivery error');
+                form.classList.add('hidden');
+                document.getElementById('form-success').classList.remove('hidden');
+            } catch (err) {
+                const sub = encodeURIComponent(`Website Preview Request — ${data.company || data.name || 'New Client'}`);
+                const body = encodeURIComponent(`Name: ${data.name || ''}\nCompany: ${data.company || ''}\nEmail: ${data.email || ''}\nCurrent Website: ${data.website || ''}`);
+                window.location.href = `mailto:ross.davidson@webcraftconsulting.co.uk?subject=${sub}&body=${body}`;
+            } finally {
+                if (btn) { btn.disabled = false; btn.textContent = prevTxt; }
+            }
         }
     </script>
 </body>
-</html></html>
+</html>
