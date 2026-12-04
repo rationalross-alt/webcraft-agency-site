@@ -1,198 +1,248 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en-GB" class="scroll-smooth">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Terms of Service | Webcraft Consulting</title>
-  <meta name="description" content="Plain-English Terms of Service for Webcraft Consulting bespoke UK website design, managed hosting, and ongoing support." />
-  <link rel="canonical" href="https://webcraftconsulting.co.uk/terms/" />
-  <meta name="theme-color" content="#0B1221" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600&family=Space+Mono&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            midnight: '#0B1221',
-            champagne: '#D4AF37',
-            archGrey: '#F2F2F2',
-            slateGold: '#1A1F2B',
-          },
-          fontFamily: {
-            serif: ['"Instrument Serif"', 'serif'],
-            sans: ['"Space Grotesk"', 'sans-serif'],
-            mono: ['"Space Mono"', 'monospace'],
-          },
-        },
-      },
-    };
-  </script>
-  <style>
-    .frosted-nav {
-      background: rgba(11, 18, 33, 0.8);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-    }
-    .hairline { height: 1px; background-color: rgba(242, 242, 242, 0.1); }
-  </style>
-<style id="wc-mobile-agency-guard">html,body{overflow-x:clip;max-width:100%}img{max-width:100%}@media(max-width:768px){section,header{height:auto!important;min-height:0!important}}</style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Terms of Service | Webcraft Consulting</title>
+    <meta name="description" content="Official Terms of Service for Webcraft Consulting. Bespoke UK web design and digital consultancy agreements.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        midnight: '#0B1221',
+                        archGrey: '#F8FAFC',
+                        champagne: '#D4AF37',
+                        champagneDark: '#B8860B',
+                        slateBorder: '#E2E8F0',
+                    },
+                    fontFamily: {
+                        serif: ['Instrument Serif', 'serif'],
+                        sans: ['Space Grotesk', 'sans-serif'],
+                        mono: ['Space Mono', 'monospace'],
+                    },
+                }
+            }
+        };
+    </script>
+
+    <style>
+        body { background-color: #F8FAFC; color: #0B1221; font-family: 'Space Grotesk', sans-serif; -webkit-font-smoothing: antialiased; }
+        .glass-nav { backdrop-filter: blur(12px); background: rgba(248, 250, 252, 0.8); border-bottom: 1px solid rgba(11, 18, 33, 0.05); }
+        .legal-gradient { background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%); }
+        .serif-display { font-family: 'Instrument Serif', serif; font-style: italic; }
+        .mono-label { font-family: 'Space Mono', monospace; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.75rem; }
+        .stagger-in { animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; opacity: 0; }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .legal-content h2 { font-family: 'Instrument Serif', serif; font-size: 2rem; margin-top: 3rem; margin-bottom: 1rem; color: #0B1221; }
+        .legal-content p { margin-bottom: 1.5rem; line-height: 1.7; color: #334155; }
+        .legal-content ul { margin-bottom: 1.5rem; list-style-type: square; padding-left: 1.5rem; color: #334155; }
+        .legal-content li { margin-bottom: 0.5rem; }
+        .image-container { overflow: hidden; position: relative; }
+        .image-container img { transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1); }
+        .image-container:hover img { transform: scale(1.05); }
+    </style>
+<style id="wc-mobile-agency-guard">
+html, body { overflow-x: clip; max-width: 100%; }
+img { max-width: 100%; }
+@media (max-width: 768px) {
+  section, header { height: auto !important; min-height: 0 !important; }
+  .overflow-x-auto { flex-direction: column !important; overflow-x: visible !important; }
+  .overflow-x-auto > * { min-width: 0 !important; width: 100% !important; }
+}
+</style>
 </head>
-<body class="bg-midnight text-archGrey font-sans antialiased selection:bg-champagne/20">
+<body class="overflow-x-clip">
 
-  <!-- Agency Gold Navbar -->
-  <nav class="frosted-nav sticky top-0 z-50 border-b border-white/5">
-    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-      <a href="/" class="group flex items-center gap-1 text-xl font-medium tracking-tighter text-white">
-        <span class="font-sans">WEBCRAFT</span><span class="text-champagne">.</span>
-      </a>
-      <div class="flex items-center gap-8">
-        <a href="/#contact" class="hidden text-[13px] font-medium uppercase tracking-widest text-white/70 transition hover:text-champagne md:block">Process</a>
-        <a href="/#contact" class="rounded-full border border-champagne/30 bg-champagne/10 px-6 py-2.5 text-[11px] font-bold uppercase tracking-[0.15em] text-champagne transition hover:bg-champagne hover:text-midnight">
-          Request Preview
-        </a>
-      </div>
-    </div>
-  </nav>
-
-  <main class="relative overflow-hidden">
-    <!-- Editorial Header -->
-    <header class="px-6 py-24 text-center md:py-32">
-      <div class="mx-auto max-w-4xl">
-        <span class="font-mono text-[10px] font-medium uppercase tracking-[0.4em] text-champagne/80">Legal Framework</span>
-        <h1 class="mt-6 font-serif text-6xl leading-[0.9] text-white md:text-8xl">Terms of Service</h1>
-        <div class="mt-10 flex flex-col items-center justify-center gap-4 font-mono text-[11px] uppercase tracking-widest text-white/40 md:flex-row">
-          <span>Last updated: 3 Dec 2026</span>
-          <span class="hidden md:block">•</span>
-          <span>Jurisdiction: England &amp; Wales</span>
+    <!-- NAVIGATION -->
+    <nav class="fixed top-0 w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="/" class="flex items-center space-x-2 group">
+                <span class="font-mono font-bold text-xl tracking-tighter text-midnight group-hover:text-champagne transition-colors">WEBCRAFT.</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-10">
+                <a href="/#process" class="mono-label text-midnight/60 hover:text-midnight transition-colors">Services</a>
+                <a href="/#investment" class="mono-label text-midnight/60 hover:text-midnight transition-colors">Investment</a>
+                <a href="mailto:ross.davidson@webcraftconsulting.co.uk" class="px-5 py-2.5 bg-midnight text-white mono-label hover:bg-champagne transition-all duration-300">Start Project</a>
+            </div>
+            <button class="md:hidden text-midnight">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5" />
+                </svg>
+            </button>
         </div>
-      </div>
+    </nav>
+
+    <!-- HERO HEADER -->
+    <header class="relative pt-40 pb-20 bg-archGrey border-b border-slateBorder">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-end">
+                <div class="stagger-in" style="animation-delay: 0.1s;">
+                    <span class="mono-label text-champagne mb-4 block">Governance & Compliance</span>
+                    <h1 class="text-6xl md:text-8xl font-serif text-midnight leading-[0.9] mb-8">
+                        Terms of <br><span class="serif-display">Service.</span>
+                    </h1>
+                    <p class="text-xl text-slate-600 max-w-md">
+                        The framework for our partnership. Transparent, professional, and built on mutual respect for the digital craft.
+                    </p>
+                </div>
+                <div class="stagger-in hidden lg:block" style="animation-delay: 0.3s;">
+                    <div class="image-container aspect-[16/9] rounded-sm grayscale hover:grayscale-0 transition-all duration-700">
+                        <img src="/assets/hero_211844.jpg" alt="Webcraft Consulting Professional Workspace" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-midnight/10"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </header>
 
-    <!-- Content Section -->
-    <div class="mx-auto max-w-4xl px-6 py-20 md:py-32">
-      <div class="grid grid-cols-1 gap-16 md:grid-cols-12">
-        
-        <!-- Sidebar Label -->
-        <div class="md:col-span-3">
-          <div class="sticky top-32">
-            <p class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-white/40">Client Agreement</p>
-            <div class="mt-4 h-px w-12 bg-champagne"></div>
-          </div>
+    <!-- MAIN CONTENT -->
+    <main class="py-24 legal-gradient">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-16">
+            
+            <!-- Sidebar Navigation -->
+            <aside class="lg:col-span-4 hidden lg:block sticky top-32 h-fit">
+                <div class="space-y-4 border-l border-slateBorder pl-8">
+                    <p class="mono-label text-midnight mb-6">Quick Navigation</p>
+                    <a href="#agreement" class="block text-sm hover:text-champagne transition-colors py-1">01. The Agreement</a>
+                    <a href="#services" class="block text-sm hover:text-champagne transition-colors py-1">02. Service Delivery</a>
+                    <a href="#payment" class="block text-sm hover:text-champagne transition-colors py-1">03. Payment Terms</a>
+                    <a href="#intellectual" class="block text-sm hover:text-champagne transition-colors py-1">04. Intellectual Property</a>
+                    <a href="#liability" class="block text-sm hover:text-champagne transition-colors py-1">05. Liability & Jurisdiction</a>
+                </div>
+                
+                <div class="mt-12 p-8 bg-midnight text-white rounded-sm">
+                    <p class="font-serif text-2xl mb-4 italic">Need clarification?</p>
+                    <p class="text-sm text-slate-400 mb-6">If you have questions regarding our bespoke terms, Ross is available for a direct consultation.</p>
+                    <a href="mailto:ross.davidson@webcraftconsulting.co.uk" class="inline-block mono-label border-b border-champagne text-champagne pb-1 hover:text-white hover:border-white transition-all">Get in touch</a>
+                </div>
+
+                <div class="mt-8 image-container aspect-square rounded-sm overflow-hidden">
+                    <img src="/assets/craft_211844.jpg" alt="The Craft of Web Design" class="w-full h-full object-cover">
+                </div>
+            </aside>
+
+            <!-- Legal Text -->
+            <article class="lg:col-span-8 legal-content">
+                <div id="agreement">
+                    <p class="mono-label text-champagne">Last Updated: October 2023</p>
+                    <h2>01. The Agreement</h2>
+                    <p>Webcraft Consulting ("the Consultant", "we", "us") provides bespoke web design, development, and digital consultancy services. These Terms of Service govern the relationship between Webcraft Consulting and the Client ("you"). By commissioning our services or accepting a proposal, you agree to be bound by these terms.</p>
+                    <p>Our primary commitment is the delivery of a high-performance digital asset. We operate under the principle of "See it working before you pay a penny," ensuring absolute transparency in our creative process.</p>
+                </div>
+
+                <div class="my-12 image-container h-64 md:h-96 rounded-sm">
+                    <img src="/assets/devices_211844.jpg" alt="Responsive Design Testing" class="w-full h-full object-cover">
+                    <div class="absolute bottom-0 left-0 p-6 bg-gradient-to-t from-midnight/80 to-transparent w-full">
+                        <p class="text-white mono-label">Mobile-First Professional Excellence</p>
+                    </div>
+                </div>
+
+                <div id="services">
+                    <h2>02. Service Delivery & Scope</h2>
+                    <p>We provide two primary engagement models as detailed in our pricing structure:</p>
+                    <ul>
+                        <li><strong>Option A (Bespoke Ownership):</strong> A one-off design and build phase followed by managed hosting and maintenance.</li>
+                        <li><strong>Option B (All-Inclusive Monthly):</strong> An ongoing service agreement with a minimum 3-month commitment.</li>
+                    </ul>
+                    <p>We guarantee zero disruption to your existing business communication infrastructure, including Microsoft 365, GoDaddy, and Google Workspace emails, during any DNS migrations or website launches.</p>
+                </div>
+
+                <div id="payment">
+                    <h2>03. Payment Terms</h2>
+                    <p>For Option A, a commencement fee may be required as outlined in your specific proposal. The final balance is due upon project approval. Monthly management fees of £49 are billed via recurring invoice.</p>
+                    <p>For Option B, the £99 monthly fee commences upon the start of the project. Failure to maintain payments may result in the suspension of hosting services and digital visibility.</p>
+                </div>
+
+                <div class="my-12 grid grid-cols-2 gap-4">
+                    <div class="image-container aspect-video rounded-sm">
+                        <img src="/assets/studio_211844.jpg" alt="Webcraft Studio" class="w-full h-full object-cover">
+                    </div>
+                    <div class="bg-slate-100 p-8 flex flex-col justify-center">
+                        <p class="font-serif text-2xl italic text-midnight">"Quality is never an accident; it is always the result of intelligent effort."</p>
+                    </div>
+                </div>
+
+                <div id="intellectual">
+                    <h2>04. Intellectual Property</h2>
+                    <p>Upon full payment of all outstanding invoices, ownership of the bespoke website design and code transitions to the Client (under Option A). We retain the right to showcase the work in our portfolio and marketing materials unless a non-disclosure agreement (NDA) is specifically requested and signed.</p>
+                </div>
+
+                <div id="liability">
+                    <h2>05. Liability & Jurisdiction</h2>
+                    <p>Webcraft Consulting shall not be liable for any indirect, incidental, or consequential damages resulting from the use or inability to use our services. While we implement industry-standard SEO and security practices, we do not guarantee specific search engine rankings or absolute immunity from cyber threats.</p>
+                    <p>These terms are governed by the laws of England and Wales. Any disputes shall be subject to the exclusive jurisdiction of the courts of England and Wales.</p>
+                </div>
+
+                <div class="mt-20 pt-12 border-t border-slateBorder">
+                    <p class="text-sm text-slate-500 italic">Webcraft Consulting is the trading name of Ross Davidson. Registered in England & Wales.</p>
+                </div>
+            </article>
         </div>
+    </main>
 
-        <!-- Legal Text -->
-        <div class="space-y-20 md:col-span-9">
-          
-          <section class="group">
-            <span class="font-mono text-xs font-bold text-champagne">01</span>
-            <h2 class="mt-4 font-serif text-3xl text-white md:text-4xl">Who We Are</h2>
-            <div class="hairline my-6"></div>
-            <p class="text-lg leading-relaxed text-archGrey/70">Webcraft Consulting is a trading name of Ross Davidson, operating in Essex, United Kingdom. You can reach us directly at <a href="mailto:ross.davidson@webcraftconsulting.co.uk" class="text-white underline decoration-champagne/40 underline-offset-4 transition hover:decoration-champagne">ross.davidson@webcraftconsulting.co.uk</a>.</p>
-          </section>
-
-          <section class="group">
-            <span class="font-mono text-xs font-bold text-champagne">02</span>
-            <h2 class="mt-4 font-serif text-3xl text-white md:text-4xl">Zero-Risk Preview Guarantee</h2>
-            <div class="hairline my-6"></div>
-            <p class="text-lg leading-relaxed text-archGrey/70">We build a bespoke working concept preview of your website so you can test it on your phone before paying anything. Requesting or viewing a preview creates zero financial obligation. A contract only begins once you approve your design, choose a plan, and complete payment.</p>
-          </section>
-
-          <section class="group">
-            <span class="font-mono text-xs font-bold text-champagne">03</span>
-            <h2 class="mt-4 font-serif text-3xl text-white md:text-4xl">Plans &amp; Pricing</h2>
-            <div class="hairline my-6"></div>
-            <div class="space-y-6 text-lg leading-relaxed text-archGrey/70">
-              <div class="flex gap-4">
-                <div class="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-champagne"></div>
-                <p><strong class="text-white">Option A — Bespoke Ownership (£495 one-off + £49/month):</strong> £495 covers your bespoke design, build, mobile optimisation, SEO/GEO setup, and launch. The £49/month managed plan covers UK/global CDN hosting, SSL security, backups, monitoring, and reasonable ongoing small text/photo updates. Rolling monthly with 30 days' written notice to cancel hosting.</p>
-              </div>
-              <div class="flex gap-4">
-                <div class="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-champagne"></div>
-                <p><strong class="text-white">Option B — All-Inclusive Monthly (£99/month, £0 upfront):</strong> Includes bespoke design, build, hosting, SSL, security, and ongoing small updates with no upfront build fee. Subject to a <strong class="text-white">3-month minimum term</strong>, then rolling monthly with 30 days' written notice.</p>
-              </div>
-              <div class="flex gap-4">
-                <div class="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-champagne"></div>
-                <p><strong class="text-white">Optional Domain Registration:</strong> Where requested, new domain registration is quoted transparently at checkout. Existing domains remain 100% owned by you.</p>
-              </div>
+    <!-- FOOTER -->
+    <footer class="bg-midnight text-white py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-2">
+                    <span class="font-mono font-bold text-2xl tracking-tighter text-white block mb-6">WEBCRAFT.</span>
+                    <p class="text-slate-400 max-w-sm mb-8">
+                        Bespoke digital consultancy for UK businesses. Built in Essex, serving the nation with high-performance web architecture.
+                    </p>
+                    <div class="flex space-x-6">
+                        <a href="mailto:ross.davidson@webcraftconsulting.co.uk" class="text-champagne hover:text-white transition-colors">
+                            ross.davidson@webcraftconsulting.co.uk
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <p class="mono-label text-white/40 mb-6">Navigation</p>
+                    <ul class="space-y-4">
+                        <li><a href="/" class="hover:text-champagne transition-colors">Home</a></li>
+                        <li><a href="/#process" class="hover:text-champagne transition-colors">Services</a></li>
+                        <li><a href="/#investment" class="hover:text-champagne transition-colors">Investment</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="mono-label text-white/40 mb-6">Legal</p>
+                    <ul class="space-y-4">
+                        <li><a href="/privacy/" class="hover:text-champagne transition-colors">Privacy Policy</a></li>
+                        <li><a href="/terms/" class="text-champagne">Terms of Service</a></li>
+                    </ul>
+                </div>
             </div>
-          </section>
-
-          <section class="group">
-            <span class="font-mono text-xs font-bold text-champagne">04</span>
-            <h2 class="mt-4 font-serif text-3xl text-white md:text-4xl">Zero-Disruption Email &amp; DNS Promise</h2>
-            <div class="hairline my-6"></div>
-            <p class="text-lg leading-relaxed text-archGrey/70">When launching your website onto your domain, we only update web routing records (<code class="text-champagne">A</code> / <code class="text-champagne">CNAME</code>) and never alter or remove your existing Microsoft 365, Google Workspace, or GoDaddy email (<code class="text-champagne">MX</code> / <code class="text-champagne">SPF</code> / <code class="text-champagne">DKIM</code>) records without your explicit written instruction.</p>
-          </section>
-
-          <section class="group">
-            <span class="font-mono text-xs font-bold text-champagne">05</span>
-            <h2 class="mt-4 font-serif text-3xl text-white md:text-4xl">Payments &amp; Billing</h2>
-            <div class="hairline my-6"></div>
-            <p class="text-lg leading-relaxed text-archGrey/70">All payments are processed securely via Stripe (Card, Apple Pay, Google Pay, Pay by Bank, or UK BACS Direct Debit). Failed recurring payments are retried automatically; if an account remains unpaid 14 days after notice, hosted services may be paused until settled.</p>
-          </section>
-
-          <section class="group">
-            <span class="font-mono text-xs font-bold text-champagne">06</span>
-            <h2 class="mt-4 font-serif text-3xl text-white md:text-4xl">Ownership &amp; Intellectual Property</h2>
-            <div class="hairline my-6"></div>
-            <div class="space-y-6 text-lg leading-relaxed text-archGrey/70">
-              <div class="flex gap-4">
-                <div class="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-champagne"></div>
-                <p>You always retain 100% ownership of your business name, domain, logos, copy, and photographs provided to us.</p>
-              </div>
-              <div class="flex gap-4">
-                <div class="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-champagne"></div>
-                <p>Under <strong class="text-white">Option A</strong>, once the £495 build fee is paid in full, you own the completed website HTML, styling, and bespoke site assets and may export or host them elsewhere at any time.</p>
-              </div>
-              <div class="flex gap-4">
-                <div class="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-champagne"></div>
-                <p>Under <strong class="text-white">Option B</strong>, the website is licensed to you while your monthly plan is active. After completing the 3-month minimum term, you may request a buyout/export option if you ever choose to self-host.</p>
-              </div>
+            
+            <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-slate-500">
+                    &copy; <script>document.write(new Date().getFullYear())</script> Webcraft Consulting. All rights reserved.
+                </p>
+                <p class="text-sm text-slate-500">
+                    Ross Davidson Trading Details · Essex, UK
+                </p>
             </div>
-          </section>
-
-          <section class="group">
-            <span class="font-mono text-xs font-bold text-champagne">07</span>
-            <h2 class="mt-4 font-serif text-3xl text-white md:text-4xl">Small Updates &amp; Fair Use</h2>
-            <div class="hairline my-6"></div>
-            <p class="text-lg leading-relaxed text-archGrey/70">Included monthly small updates cover routine text changes, price adjustments, opening hours, and swapping photos. Full page additions, custom web applications, or complete redesigns are quoted clearly in advance before any work starts.</p>
-          </section>
-
-          <section class="group">
-            <span class="font-mono text-xs font-bold text-champagne">08</span>
-            <h2 class="mt-4 font-serif text-3xl text-white md:text-4xl">Liability &amp; Governing Law</h2>
-            <div class="hairline my-6"></div>
-            <p class="text-lg leading-relaxed text-archGrey/70">We take reasonable skill and care in delivering your website and managed hosting. To the fullest extent permitted by law, our total liability under any contract is limited to the fees paid by you in the preceding 12 months. Nothing in these terms limits liability for death or personal injury caused by negligence, fraud, or any liability that cannot legally be excluded. These terms are governed by the laws of England and Wales.</p>
-          </section>
-
         </div>
-      </div>
-    </div>
-  </main>
+    </footer>
 
-  <!-- Agency Gold Footer -->
-  <footer class="bg-midnight py-20 text-white/40 border-t border-white/5">
-    <div class="mx-auto max-w-7xl px-6">
-      <div class="flex flex-col items-center justify-between gap-12 md:flex-row">
-        <div class="text-center md:text-left">
-          <div class="text-xl font-medium tracking-tighter text-white">
-            WEBCRAFT<span class="text-champagne">.</span>
-          </div>
-          <p class="mt-4 font-mono text-[10px] uppercase tracking-[0.2em]">© 2026 Ross Davidson. All Rights Reserved.</p>
-        </div>
-        <div class="flex flex-wrap justify-center gap-8 font-mono text-[10px] uppercase tracking-[0.2em]">
-          <a href="/" class="transition hover:text-champagne">Home</a>
-          <a href="/privacy/" class="transition hover:text-champagne">Privacy Policy</a>
-          <a href="/terms/" class="text-white">Terms of Service</a>
-        </div>
-      </div>
-      <div class="mt-16 h-px w-full bg-white/5"></div>
-      <p class="mt-8 text-center font-mono text-[9px] uppercase tracking-[0.3em]">Bespoke Digital Craftsmanship • Essex, UK</p>
-    </div>
-  </footer>
+    <script>
+        // Simple Intersection Observer for scroll animations
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = "1";
+                    entry.target.style.transform = "translateY(0)";
+                }
+            });
+        }, observerOptions);
 
+        document.querySelectorAll('.stagger-in').forEach(el => observer.observe(el));
+    </script>
 </body>
 </html>
