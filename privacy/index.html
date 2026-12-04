@@ -1,59 +1,218 @@
-<!doctype html>
-<html lang="en-GB">
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy notice | WebCraft Consulting</title>
+  <title>Privacy Notice | WebCraft Consulting</title>
   <meta name="description" content="How WebCraft Consulting collects, uses and protects your personal information.">
   <link rel="canonical" href="https://webcraftconsulting.co.uk/privacy/">
-  <meta name="theme-color" content="#0a0f1a">
-  <link rel="stylesheet" href="/assets/site.css">
+  <meta name="theme-color" content="#0B1221">
+  
+  <!-- Typography: Agency Gold Standard -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: '#0B1221',
+            archGrey: '#F8FAFC',
+            champagne: '#D4AF37',
+            gold: '#D4AF37',
+            slate: {
+              850: '#1E293B',
+              950: '#020617',
+            }
+          },
+          fontFamily: {
+            serif: ['Instrument Serif', 'serif'],
+            sans: ['Space Grotesk', 'sans-serif'],
+            mono: ['Space Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <style type="text/css">
+    .frosted-nav {
+      background: rgba(11, 18, 33, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+    }
+    .legal-content p, .legal-content li {
+      line-height: 1.8;
+      color: #334155;
+    }
+    .hairline {
+      height: 1px;
+      background: linear-gradient(to right, rgba(11, 18, 33, 0.1) 0%, rgba(11, 18, 33, 0.02) 100%);
+    }
+    .text-balance { text-wrap: balance; }
+  </style>
+<style id="wc-mobile-agency-guard">html,body{overflow-x:clip;max-width:100%}img{max-width:100%}@media(max-width:768px){section,header{height:auto!important;min-height:0!important}}</style>
 </head>
-<body>
-  <header class="site-header">
-    <div class="wrap nav">
-      <a class="logo" href="/">WebCraft<span>Consulting</span></a>
-      <nav class="nav-links" aria-label="Main"><a class="btn btn-primary btn-small" href="/#contact">Get your free preview</a></nav>
+<body class="bg-archGrey font-sans text-midnight antialiased selection:bg-gold/20">
+
+  <!-- Navigation -->
+  <nav class="frosted-nav fixed top-0 w-full z-50">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="/" class="group flex items-center gap-3">
+        <div class="w-2 h-2 rounded-full bg-gold shadow-[0_0_10px_rgba(212,175,55,0.4)]"></div>
+        <span class="font-medium tracking-tight text-white text-xl uppercase">WebCraft</span>
+      </a>
+      <div class="flex items-center gap-8">
+        <a href="/#contact" class="hidden md:block text-[10px] font-mono uppercase tracking-[0.2em] text-white/70 hover:text-gold transition-colors">Contact</a>
+        <a href="/#contact" class="bg-gold text-midnight px-6 py-2.5 text-xs font-mono uppercase tracking-widest font-bold hover:bg-white transition-all duration-500">Request Preview</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="bg-midnight pt-48 pb-32 px-6 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10 pointer-events-none">
+        <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_50%_50%,_#D4AF37_0%,_transparent_50%)]"></div>
+    </div>
+    <div class="max-w-4xl mx-auto relative z-10">
+      <span class="font-mono text-[10px] uppercase tracking-[0.4em] text-gold mb-6 block">Legal Documentation</span>
+      <h1 class="font-serif text-6xl md:text-8xl text-white leading-[0.9] text-balance">Privacy Notice</h1>
+      <div class="mt-12 flex items-center gap-6">
+        <div class="h-px w-16 bg-gold/40"></div>
+        <p class="font-mono text-[10px] uppercase tracking-[0.25em] text-slate-400">Last updated 26 November 2026</p>
+      </div>
     </div>
   </header>
 
-  <main class="wrap legal">
-    <h1>Privacy notice</h1>
-    <p class="muted">Last updated 26 November 2026</p>
+  <!-- Editorial Body -->
+  <main class="max-w-4xl mx-auto px-6 py-32 legal-content">
+    
+    <!-- 01 Who we are -->
+    <section class="mb-24">
+      <div class="flex flex-col md:flex-row gap-8 md:gap-20">
+        <div class="md:w-1/4">
+          <span class="font-mono text-xs text-gold font-bold tracking-tighter">01</span>
+          <h2 class="font-serif text-3xl mt-4 text-midnight">Who we are</h2>
+        </div>
+        <div class="md:w-3/4">
+          <p class="text-xl text-slate-800 mb-8 leading-relaxed">WebCraft Consulting is a trading name of <strong>Ross Davidson</strong>, who is responsible for your personal information (the "data controller").</p>
+          <p class="text-slate-600">For any enquiries regarding your data, you can contact us directly at <a href="mailto:Ross.Davidson@webcraftconsulting.co.uk" class="text-midnight font-medium underline decoration-gold/40 underline-offset-4 hover:decoration-gold transition-all">Ross.Davidson@webcraftconsulting.co.uk</a>.</p>
+        </div>
+      </div>
+      <div class="hairline mt-24"></div>
+    </section>
 
-    <h2>Who we are</h2>
-    <p>WebCraft Consulting is a trading name of Ross Davidson, who is responsible for your personal information (the "data controller"). You can contact us at <a href="mailto:Ross.Davidson@webcraftconsulting.co.uk">Ross.Davidson@webcraftconsulting.co.uk</a>.</p>
+    <!-- 02 What we collect -->
+    <section class="mb-24">
+      <div class="flex flex-col md:flex-row gap-8 md:gap-20">
+        <div class="md:w-1/4">
+          <span class="font-mono text-xs text-gold font-bold tracking-tighter">02</span>
+          <h2 class="font-serif text-3xl mt-4 text-midnight">What we collect</h2>
+        </div>
+        <div class="md:w-3/4">
+          <ul class="space-y-6 list-none">
+            <li class="flex gap-6">
+              <span class="font-mono text-[10px] text-gold mt-2">●</span>
+              <span class="text-slate-700">Details you send us through our enquiry form or by email: your name, business name, email address, phone number and your message.</span>
+            </li>
+            <li class="flex gap-6">
+              <span class="font-mono text-[10px] text-gold mt-2">●</span>
+              <span class="text-slate-700">Business information that is already public, such as a company's registered name and address on Companies House, or its public business listing, which we may use to prepare a website preview for that business.</span>
+            </li>
+          </ul>
+          <div class="mt-12 p-8 bg-white border border-slate-100 shadow-sm">
+            <p class="italic text-sm text-slate-500 font-light leading-relaxed">This website does not use advertising or tracking cookies, and it does not run analytics that identify you.</p>
+          </div>
+        </div>
+      </div>
+      <div class="hairline mt-24"></div>
+    </section>
 
-    <h2>What we collect</h2>
-    <ul>
-      <li>Details you send us through our enquiry form or by email: your name, business name, email address, phone number and your message.</li>
-      <li>Business information that is already public, such as a company's registered name and address on Companies House, or its public business listing, which we may use to prepare a website preview for that business.</li>
-    </ul>
-    <p>This website does not use advertising or tracking cookies, and it does not run analytics that identify you.</p>
+    <!-- 03 How we use it -->
+    <section class="mb-24">
+      <div class="flex flex-col md:flex-row gap-8 md:gap-20">
+        <div class="md:w-1/4">
+          <span class="font-mono text-xs text-gold font-bold tracking-tighter">03</span>
+          <h2 class="font-serif text-3xl mt-4 text-midnight">How we use it</h2>
+        </div>
+        <div class="md:w-3/4">
+          <ul class="space-y-8 list-none">
+            <li class="flex gap-6">
+              <span class="font-mono text-[10px] text-gold mt-2">●</span>
+              <span class="text-slate-700"><strong class="text-midnight font-medium">Pre-contractual steps:</strong> To reply to your enquiry and, if you ask, to build and discuss your website preview. Our lawful basis is your request and our legitimate interest in responding.</span>
+            </li>
+            <li class="flex gap-6">
+              <span class="font-mono text-[10px] text-gold mt-2">●</span>
+              <span class="text-slate-700"><strong class="text-midnight font-medium">Service Provision:</strong> To provide our services if you become a customer. Our lawful basis is the contract with you.</span>
+            </li>
+            <li class="flex gap-6">
+              <span class="font-mono text-[10px] text-gold mt-2">●</span>
+              <span class="text-slate-700"><strong class="text-midnight font-medium">Legitimate Interest:</strong> To contact businesses about our services using public business contact details. Every such message identifies us clearly and lets you opt out, and we keep a do-not-contact list so we never contact you again once you ask us not to.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="hairline mt-24"></div>
+    </section>
 
-    <h2>How we use it and why</h2>
-    <ul>
-      <li>To reply to your enquiry and, if you ask, to build and discuss your website preview. Our lawful basis is your request (taking steps before a contract) and our legitimate interest in responding.</li>
-      <li>To provide our services if you become a customer. Our lawful basis is the contract with you.</li>
-      <li>To contact businesses about our services using public business contact details. Our lawful basis is legitimate interest. Every such message identifies us clearly and lets you opt out, and we keep a do-not-contact list so we never contact you again once you ask us not to.</li>
-    </ul>
+    <!-- 04 Sharing & Retention -->
+    <section class="mb-24">
+      <div class="flex flex-col md:flex-row gap-8 md:gap-20">
+        <div class="md:w-1/4">
+          <span class="font-mono text-xs text-gold font-bold tracking-tighter">04</span>
+          <h2 class="font-serif text-3xl mt-4 text-midnight">Governance</h2>
+        </div>
+        <div class="md:w-3/4">
+          <h3 class="font-mono text-[10px] uppercase tracking-widest text-gold mb-4">Data Sharing</h3>
+          <p class="mb-12 text-slate-700">We do not sell your information. We use a small number of trusted providers to run our business, such as our email provider (Microsoft) and our website hosts (GitHub and Cloudflare). They only process information on our behalf.</p>
+          
+          <h3 class="font-mono text-[10px] uppercase tracking-widest text-gold mb-4">Retention Policy</h3>
+          <p class="text-slate-700">Enquiries that do not lead to work are deleted within 12 months. Customer records are kept for as long as we provide services to you and then for up to 6 years for legal and accounting reasons. Do-not-contact requests are kept for as long as needed to honour them.</p>
+        </div>
+      </div>
+      <div class="hairline mt-24"></div>
+    </section>
 
-    <h2>Who we share it with</h2>
-    <p>We do not sell your information. We use a small number of trusted providers to run our business, such as our email provider (Microsoft) and our website hosts (GitHub and Cloudflare). They only process information on our behalf.</p>
+    <!-- 05 Your Rights -->
+    <section class="mb-24">
+      <div class="flex flex-col md:flex-row gap-8 md:gap-20">
+        <div class="md:w-1/4">
+          <span class="font-mono text-xs text-gold font-bold tracking-tighter">05</span>
+          <h2 class="font-serif text-3xl mt-4 text-midnight">Your Rights</h2>
+        </div>
+        <div class="md:w-3/4">
+          <p class="mb-8 text-slate-700">You can ask to see the information we hold about you, ask us to correct or delete it, object to how we use it, or ask us to stop contacting you. Just email us and we will respond within one month.</p>
+          <p class="text-slate-700">If you are unhappy with how we have handled your information, you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk/make-a-complaint/" class="text-midnight font-medium underline decoration-gold/40 underline-offset-4 hover:decoration-gold transition-all">ico.org.uk</a>.</p>
+        </div>
+      </div>
+    </section>
 
-    <h2>How long we keep it</h2>
-    <p>Enquiries that do not lead to work are deleted within 12 months. Customer records are kept for as long as we provide services to you and then for up to 6 years for legal and accounting reasons. Do-not-contact requests are kept for as long as needed to honour them.</p>
-
-    <h2>Your rights</h2>
-    <p>You can ask to see the information we hold about you, ask us to correct or delete it, object to how we use it, or ask us to stop contacting you. Just email us and we will respond within one month.</p>
-    <p>If you are unhappy with how we have handled your information, you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>.</p>
   </main>
 
-  <footer>
-    <div class="wrap foot">
-      <div>© 2026 WebCraft Consulting. WebCraft Consulting is a trading name of Ross Davidson.</div>
-      <div><a href="/">Home</a> · <a href="mailto:Ross.Davidson@webcraftconsulting.co.uk">Ross.Davidson@webcraftconsulting.co.uk</a></div>
+  <!-- Footer -->
+  <footer class="bg-midnight text-white py-24 px-6 border-t border-white/5">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-16">
+        <div class="max-w-sm">
+          <div class="flex items-center gap-3 mb-8">
+            <div class="w-2 h-2 rounded-full bg-gold"></div>
+            <span class="font-medium tracking-tight text-xl uppercase">WebCraft</span>
+          </div>
+          <p class="text-slate-400 text-xs font-light leading-relaxed tracking-wide">
+            © 2026 WebCraft Consulting. WebCraft Consulting is a trading name of Ross Davidson. Registered in the United Kingdom.
+          </p>
+        </div>
+        <div class="flex flex-col md:flex-row gap-8 md:gap-16 font-mono text-[10px] uppercase tracking-[0.3em]">
+          <a href="/" class="text-slate-400 hover:text-gold transition-all duration-300">Home</a>
+          <a href="mailto:Ross.Davidson@webcraftconsulting.co.uk" class="text-slate-400 hover:text-gold transition-all duration-300">Contact Studio</a>
+          <a href="/privacy" class="text-gold">Privacy Notice</a>
+        </div>
+      </div>
     </div>
   </footer>
+
 </body>
 </html>
